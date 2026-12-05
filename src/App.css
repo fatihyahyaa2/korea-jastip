@@ -1,0 +1,383 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #faf9f6;
+  color: #333;
+}
+
+.navbar {
+  background: white;
+  padding: 20px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #eee;
+}
+
+.navbar h2 {
+  letter-spacing: 2px;
+}
+
+.hero {
+  text-align: center;
+  padding: 65px 20px;
+  background: #eee9df;
+}
+
+.hero h1 {
+  font-size: 32px;
+}
+
+.hero p {
+  color: #666;
+}
+
+.catalog {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.categories {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 20px 0;
+}
+
+.categories button {
+  padding: 9px 18px;
+  border: 1px solid #ddd;
+  background: white;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.categories button.active {
+  background: #333;
+  color: white;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+.product-card {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid #eee;
+}
+
+.product-card img,
+.image-placeholder {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.image-placeholder {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #eee;
+  color: #999;
+}
+
+.product-info {
+  padding: 16px;
+}
+
+.product-category {
+  color: #999;
+  font-size: 12px;
+}
+
+.product-info h3 {
+  margin: 10px 0;
+}
+
+.product-info p {
+  color: #777;
+  font-size: 13px;
+  min-height: 35px;
+}
+
+.product-info strong {
+  font-size: 17px;
+}
+
+.error {
+  color: red;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  background: white;
+  margin-top: 60px;
+}
+
+@media (max-width: 768px) {
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .navbar {
+    flex-direction: column;
+    gap: 5px;
+  }
+}
+
+@media (max-width: 450px) {
+  .product-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* TOMBOL KERANJANG NAVBAR */
+
+.cart-link {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+
+/* TOMBOL TAMBAH KERANJANG */
+
+.add-cart-button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  border: none;
+  background: #333;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.add-cart-button:hover {
+  background: #555;
+}
+
+/* NOTIFIKASI */
+
+.cart-message {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #333;
+  color: white;
+  padding: 15px 20px;
+  border-radius: 8px;
+  z-index: 10;
+}
+
+.cart-message button {
+  margin-left: 15px;
+  color: white;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+/* KERANJANG */
+
+.cart-section {
+  max-width: 1000px;
+  margin: 60px auto;
+  padding: 30px 20px;
+  background: white;
+  border-radius: 10px;
+}
+
+.cart-section h2 {
+  margin-bottom: 25px;
+}
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 20px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.cart-item-info {
+  flex: 1;
+}
+
+.cart-item-info h3 {
+  margin: 0 0 8px;
+}
+
+.cart-item-info p {
+  color: #777;
+  margin: 0;
+}
+
+.quantity-control {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.quantity-control button {
+  width: 30px;
+  height: 30px;
+  border: 1px solid #ddd;
+  background: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.remove-button {
+  border: none;
+  background: none;
+  color: #c44;
+  cursor: pointer;
+}
+
+.cart-total {
+  margin-top: 25px;
+  text-align: right;
+}
+
+.cart-total div {
+  display: flex;
+  justify-content: space-between;
+  margin: 15px 0;
+}
+
+.cart-note {
+  font-size: 12px;
+  color: #888;
+}
+
+.checkout-button {
+  width: 100%;
+  padding: 15px;
+  background: #333;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+  .cart-item {
+    flex-wrap: wrap;
+  }
+
+  .cart-item-info {
+    flex-basis: 100%;
+  }
+
+  .cart-total {
+    text-align: left;
+  }
+}
+
+/* CHECKOUT FORM */
+
+.checkout-section {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 10px;
+  border: 1px solid #eee;
+}
+
+.checkout-section h2 {
+  margin-bottom: 25px;
+}
+
+.checkout-section form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.checkout-section label {
+  font-weight: bold;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.checkout-section input,
+.checkout-section textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+.checkout-section input:focus,
+.checkout-section textarea:focus {
+  outline: none;
+  border-color: #777;
+}
+
+.checkout-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ORDER SUCCESS */
+
+.order-success {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 30px;
+  background: #edf7ed;
+  border-radius: 10px;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.order-success h2 {
+  color: #287a35;
+}
+
+.order-success strong {
+  display: block;
+  margin: 15px 0;
+  font-size: 14px;
+}
+
+/* FORM TITIP PRODUK CUSTOM */
+.custom-request-section {
+  max-width: 1000px;
+  margin: 48px auto;
+  padding: 32px;
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 14px;
+}
+.custom-request-heading { margin-bottom: 24px; }
+.custom-request-heading > span { color: #9a7650; font-size: 11px; font-weight: 700; letter-spacing: 1.5px; }
+.custom-request-heading h2 { margin: 8px 0; font-size: 26px; }
+.custom-request-heading p { color: #777; line-height: 1.6; }
+.custom-request-form label { display: flex; flex-direction: column; gap: 8px; color: #444; font-weight: 600; font-size: 14px; }
+.custom-request-form input, .custom-request-form textarea { width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 7px; font: inherit; font-weight: 400; }
+.custom-request-form small, .custom-file-name { color: #777; font-weight: 400; }
+.custom-form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-bottom: 18px; }
+.custom-submit-button { margin-top: 18px; padding: 14px 22px; border: 0; border-radius: 7px; background: #333; color: #fff; font-weight: 700; cursor: pointer; }
+.custom-submit-button:disabled { opacity: .6; cursor: wait; }
+.custom-success { color: #167447; background: #edf8f1; padding: 12px; border-radius: 7px; overflow-wrap: anywhere; }
+@media (max-width: 650px) { .custom-request-section { margin: 30px 14px; padding: 22px 16px; } .custom-form-grid { grid-template-columns: 1fr; } .custom-submit-button { width: 100%; } }

@@ -1,0 +1,321 @@
+/* =========================
+   ADMIN DASHBOARD
+========================= */
+
+.admin-container {
+  min-height: 100vh;
+  background: #f4f6fa;
+  padding: 30px;
+  color: #222;
+  font-family: Arial, sans-serif;
+}
+
+.admin-login {
+  width: 100%;
+  max-width: 420px;
+  margin: 100px auto;
+  padding: 35px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+}
+
+.admin-login h2 {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.admin-login input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+.admin-login button {
+  width: 100%;
+  padding: 13px;
+  background: #1d3557;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.admin-login button:hover {
+  background: #294d78;
+}
+
+/* HEADER */
+
+.admin-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.admin-header h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+.admin-header button,
+.admin-container button {
+  cursor: pointer;
+}
+
+/* MAIN */
+
+.admin-main {
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* STATISTICS */
+
+.admin-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.admin-stat {
+  background: white;
+  padding: 22px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+}
+
+/* ORDER CARD */
+
+.admin-order-card {
+  background: white;
+  padding: 24px;
+  border-radius: 14px;
+  margin-bottom: 20px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+.admin-order-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 15px;
+}
+
+.admin-order-heading {
+  font-size: 19px;
+  font-weight: bold;
+}
+
+.admin-order-card p {
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.admin-order-item {
+  padding: 15px;
+  margin-top: 12px;
+  background: #f7f8fa;
+  border-radius: 10px;
+}
+
+.admin-whatsapp {
+  display: inline-block;
+  padding: 12px 18px;
+  margin-top: 15px;
+  background: #25d366;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.admin-whatsapp:hover {
+  background: #1da851;
+}
+
+.error {
+  color: #dc2626;
+  margin-top: 10px;
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+  .admin-container {
+    padding: 15px;
+  }
+
+  .admin-login {
+    margin: 50px auto;
+    padding: 25px;
+    box-sizing: border-box;
+  }
+
+  .admin-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-header h1 {
+    font-size: 23px;
+  }
+
+  .admin-order-card {
+    padding: 17px;
+  }
+}
+
+/* =========================
+   ORDER STATUS MANAGEMENT
+========================= */
+
+.admin-status-control {
+  margin-top: 22px;
+  padding: 18px;
+  background: #f4f6fa;
+  border-radius: 10px;
+}
+
+.admin-status-control h4 {
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+
+.admin-status-control select {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: white;
+  font-size: 15px;
+}
+
+.admin-status-control button {
+  width: 100%;
+  padding: 12px;
+  background: #1d3557;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.admin-status-control button:disabled {
+  background: #aaa;
+  cursor: not-allowed;
+}
+
+.admin-status-control button:not(:disabled):hover {
+  background: #294d78;
+}
+
+/* =================================
+   STEP 7.5 - SEARCH AND FILTER
+================================= */
+
+.admin-filter {
+  background: white;
+  padding: 22px;
+  margin-bottom: 25px;
+  border-radius: 14px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+.admin-filter h3 {
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+.admin-filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 16px;
+  flex: 1;
+  min-width: 0;
+}
+
+.admin-filter-group label {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.admin-filter-group input,
+.admin-filter-group select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: white;
+  font-size: 14px;
+}
+
+.admin-filter-dates {
+  display: flex;
+  gap: 16px;
+}
+
+.admin-filter-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  border-top: 1px solid #eee;
+  padding-top: 15px;
+}
+
+.admin-filter-footer p {
+  margin: 0;
+  font-size: 14px;
+}
+
+.admin-filter-footer button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  background: #1d3557;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.admin-filter-footer button:hover {
+  background: #294d78;
+}
+
+/* RESPONSIVE MOBILE */
+
+@media (max-width: 650px) {
+  .admin-filter {
+    padding: 16px;
+  }
+
+  .admin-filter-dates {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .admin-filter-footer {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .admin-filter-footer button {
+    width: 100%;
+  }
+}
